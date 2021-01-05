@@ -1,7 +1,7 @@
-== Project Title ==
+Project Title
 <h3> RAMBADGE </h3>
-== Project Information == 
-=== Project Team Members ===
+Project Information
+<h3> Project Team Members </h3>
 <center>
 <table width="50%" border="0" align="center">
 <tr align="center">
