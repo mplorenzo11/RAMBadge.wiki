@@ -4,13 +4,6 @@
 === Project Team Members ===
 <center>
 <table width="50%" border="0" align="center">
- <tr bgcolor="#003366">
-    <th text-align = "left" width = "30%" height = "40"><font color = "white"> Name </font></th>
-    <th text-align = "left" width = "30%" height = "40"><font color = "white"> Role </font></th>
-    <th text-align = "left" width = "30%" height = "40"><font color = "white"> Email </font></th>
-</tr>     
-      
-         <tr >
 <tr align="center">
 <td style="padding:10px" height="25" bgcolor=""> Yobhel Philip Dionisio </td>	
 <td style="padding:10px" height="25" bgcolor=""> System Analyst </td>
