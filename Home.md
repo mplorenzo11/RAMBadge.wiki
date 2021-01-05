@@ -29,7 +29,7 @@ Project Information:
       </table>
 </center>
 
-=== Project Adviser ===
+Project Adviser
 <table width="50%" border="0" align="center">
  <tr bgcolor="#003366">
     <th text-align = "left" width = "30%" height = "40"><font color = "white"> Name </font></th>
@@ -41,16 +41,14 @@ Project Information:
          </tr>
 </table>
 
-=== Project Consultants ===
+Project Consultants
 <table width="50%" border="0" align="center">
- <tr bgcolor="#003366">
     <th text-align = "left" width = "30%" height = "40"><font color = "white"> Name </font></th>
 <th text-align = "left" width = "30%" height = "40"><font color = "white"> Email </font></th>
 <tr align="center">
          <td style="padding:10px" height="25" bgcolor=""> Jeniffer Arroyo </td>	
 <td style="padding:10px" height="25" bgcolor=""> jeniffera@apc.edu.ph</td>
-
-         </tr>
+ 
 <tr align="center">
          <td style="padding:10px" height="25" bgcolor=""> Jojo Castillo </td>	
 <td style="padding:10px" height="25" bgcolor=""> jojoc@apc.edu.ph</td>
