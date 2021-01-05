@@ -8,10 +8,7 @@
 <td style="padding:10px" height="25" bgcolor=""> Yobhel Philip Dionisio </td>	
 <td style="padding:10px" height="25" bgcolor=""> System Analyst </td>
 <td style="padding:10px" height="25" bgcolor=""> ymdionisio@student.apc.edu.ph </td>         
-            
-         </tr>
-         
-         <tr>
+
 <tr align="center">
          <td style="padding:10px" height="25" bgcolor=""> Daniel B. Eler </td>	
 <td style="padding:10px" height="25" bgcolor=""> Developer</td>
