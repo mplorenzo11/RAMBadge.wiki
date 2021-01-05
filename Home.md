@@ -133,7 +133,7 @@ L. Hakulinen, T. Auvinen and A. Korhonen, "The Effect of Achievement Badges on S
 J. Ahn, A. Pellicone and B. Butler, "Open badges for education: What are the implication at the intersection of open badges systems and badging?," Research in Learning Techonology, vol. 22, pp. 2-10, 2014.
 <p> Badge take on several meanings depending on their implementation and function. The research provides a short review about badges as a motivator of behavior, badges as a pedagogy tool, and badges as a signifier or credential, which link to economic and social opportunity. The goal of the researchers is to highlight some major elements of both concepts and focus on illuminating how conflicts and congruency arise at the intersections. They considered three characteristic of badges (motivation, pedagogy, and credential) and three components of open (production, access, and appropriation). In theory, affordance of open appropriation could also widen the recognition of learning as a credential to more diverse settings. The opportunities for the use of badges in open systems also highlight the numerous ways in which the concepts may cause conflict. The argument presented using the intersection of openness and badging as a framework. But still there are also important complexities within each concept. </p>
 <p> The research framework helps us to better understand how badges motivate the behavior of a person. The researchers also know now that there is a possibility for badge system to create an alternative traditional credentials such as diplomas. This research helps us to prove that using badge system could be a rich opportunity to examine the processes through which badges become used and appropriated in ways that begin to resemble more established credentials such as degrees. </p>
-= Technical Background =
+Technical Background
 Current System
 <center>
 <p> https://i.imgur.com/t7djkf0.png</p>
@@ -177,7 +177,7 @@ Object Diagram
 Class Diagram
 <p> <center> https://i.imgur.com/01mzAlK.png </center> </p>
 
-State Machine Diagram===
+State Machine Diagram
 <p> <center> https://i.imgur.com/5cBeBEe.png </center> </p>
 
 Activity Diagram 
